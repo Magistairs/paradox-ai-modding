@@ -6,6 +6,10 @@ tgma to add Europa Universalis V. tgma files (`.tgma/`, `docs/design/`, the root
 stay here. Each piece of EU5 work is rebuilt on a branch from `upstream/main` and offered
 upstream as its own PR (permission asked in JDeffner/paradox-ai-modding#5).
 
+**No EU5 work starts before #5 is answered** (decided 2026-12-14): the upstream author may
+already have local EU5 work, or want another structure. Every M1 ticket depends on a gate
+ticket the user closes once the answer is in, after adapting or closing the M1 tickets.
+
 Other design sources: [CONTRIBUTING.md](../../CONTRIBUTING.md) (verification discipline, what
 does not belong), [.tgma/research/modding-landscape.md](../../.tgma/research/modding-landscape.md)
 (landscape research, 2026-12-14), and the upstream wiki pages *Adding a Game* and *Architecture*
@@ -166,5 +170,5 @@ only. Details in `tests.md`.
 ## Trade-offs
 
 - Evidence by hand transfer: no automated freshness, but nothing proprietary goes public.
-- Building on the fork before #5 is answered: risk of rework if the author wants another
-  structure; the wiki's *Adding a Game* guide lowers it.
+- Waiting for #5 before any EU5 work: no progress meanwhile, but no duplicate of work the
+  upstream author may already have, and no rework if they want another structure.

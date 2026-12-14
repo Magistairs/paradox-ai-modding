@@ -1,5 +1,5 @@
 {
-  "step": "tickets",
+  "step": "done",
   "done": [
     "name",
     "tools",
@@ -9,7 +9,11 @@
     "tech",
     "tests",
     "workflow",
-    "rules"
+    "rules",
+    "tickets",
+    "runner",
+    "tray",
+    "phase"
   ],
   "skipped": [
     "market",
@@ -31,5 +35,6 @@
     "first-milestone": "decided",
     "test-strategy": "decided"
   },
-  "plugins": {}
+  "plugins": {},
+  "upstreamGate": 4
 }

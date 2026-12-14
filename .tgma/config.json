@@ -1,6 +1,6 @@
 {
   "projectType": "tool",
-  "phase": "define",
+  "phase": "production",
   "userLanguage": "fr",
   "documentLanguage": "en",
   "baseBranch": "main",
@@ -111,5 +111,6 @@
   },
   "routing": {
     "mode": "volume"
-  }
+  },
+  "isolation": "vm"
 }
