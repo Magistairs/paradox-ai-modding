@@ -1,0 +1,116 @@
+{
+  "projectType": "tool",
+  "phase": "production",
+  "userLanguage": "fr",
+  "documentLanguage": "en",
+  "baseBranch": "main",
+  "designDocs": [
+    "docs/design",
+    "CONTRIBUTING.md",
+    ".tgma/research"
+  ],
+  "claudePlan": "max5",
+  "parallelism": 2,
+  "maintenanceLanes": 1,
+  "window": null,
+  "pauseWhenUserActiveMinutes": 0,
+  "ambition": "beneficial",
+  "autoMerge": {
+    "fixes": true,
+    "featureChanges": true,
+    "newFeatures": true
+  },
+  "distribution": [
+    "claude-plugin"
+  ],
+  "ci": "actions",
+  "toolchain": {
+    "install": null,
+    "build": null,
+    "test": "python3 .tgma/scripts/run_checks.py",
+    "headless": null,
+    "capture": null,
+    "serve": null,
+    "play": null,
+    "allow": [
+      "python3 -m unittest",
+      "python3 tests/",
+      "python3 plugins/paradox-ai-modding/",
+      "python3 .tgma/scripts/run_checks.py",
+      "bash tests/",
+      "shellcheck"
+    ]
+  },
+  "roles": {
+    "implementer": {
+      "model": "sonnet",
+      "effort": "medium",
+      "maxTurns": 150
+    },
+    "reviewer": {
+      "effort": "medium"
+    },
+    "security": {
+      "model": "sonnet",
+      "effort": "medium"
+    },
+    "improver": {
+      "model": "opus",
+      "effort": "high"
+    },
+    "designer": {
+      "model": "opus",
+      "effort": "medium"
+    },
+    "gardener": {
+      "model": "opus",
+      "effort": "medium"
+    },
+    "playtester": {
+      "model": "sonnet",
+      "effort": "medium"
+    },
+    "marketing": {
+      "model": "sonnet",
+      "effort": "medium"
+    }
+  },
+  "triggers": {
+    "gardener": {
+      "mergedPrs": 10
+    },
+    "security": {
+      "mergedPrs": 10
+    },
+    "designer": {
+      "mergedPrs": 10
+    },
+    "improver": {
+      "mergedPrs": 10
+    },
+    "playtester": {
+      "mergedPrs": 10
+    }
+  },
+  "backends": {
+    "claude": {
+      "kind": "subscription",
+      "tier": "top"
+    },
+    "openrouter": {
+      "kind": "anthropic-api",
+      "tier": "basic",
+      "baseUrl": "https://openrouter.ai/api",
+      "keyEnv": "OPENROUTER_API_KEY",
+      "models": {
+        "opus": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "sonnet": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "haiku": "google/gemma-4-31b-it:free"
+      }
+    }
+  },
+  "routing": {
+    "mode": "volume"
+  },
+  "isolation": "vm"
+}
