@@ -1,0 +1,35 @@
+{
+  "step": "tickets",
+  "done": [
+    "name",
+    "tools",
+    "language",
+    "repository",
+    "definition",
+    "tech",
+    "tests",
+    "workflow",
+    "rules"
+  ],
+  "skipped": [
+    "market",
+    "voice",
+    "plugins",
+    "byok-tools"
+  ],
+  "topics": {
+    "pitch": "decided",
+    "comparable-tools": "decided",
+    "audience": "decided",
+    "interface": "decided",
+    "core-loop": "decided",
+    "main-features": "decided",
+    "first-use": "decided",
+    "pillars": "decided",
+    "final-scope": "decided",
+    "platforms": "decided",
+    "first-milestone": "decided",
+    "test-strategy": "decided"
+  },
+  "plugins": {}
+}
